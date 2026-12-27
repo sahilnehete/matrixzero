@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.exe filter=lfs diff=lfs merge=lfs -text
+*-Windows-x64.zip filter=lfs diff=lfs merge=lfs -text
+*-Source.zip binary
+*.pdf binary
+*.ico binary
+*.png binary
