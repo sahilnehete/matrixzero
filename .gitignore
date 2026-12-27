@@ -1,0 +1,11 @@
+node_modules/
+dist/
+out/
+.cache/
+test-results/
+playwright-report/
+*.log
+.env*
+.DS_Store
+public/may/
+release/

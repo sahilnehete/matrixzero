@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Mark Zero | Windows installation and first steps</title>
+<style>
+@font-face{font-family:DM;src:url('../node_modules/@fontsource-variable/dm-sans/files/dm-sans-latin-wght-normal.woff2');font-weight:100 1000}
+@page{size:A4;margin:0}
+*{box-sizing:border-box}body{margin:0;font:15px/1.52 DM, sans-serif;color:#282835;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+article{width:210mm;height:297mm;padding:14mm 16mm;position:relative;break-after:page}article:last-child{break-after:auto}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:15px}
+header{margin-bottom:26px}
+header span{display:flex;align-items:center;font-size:20px;letter-spacing:-.8px;font-weight:730;gap:10px}
+header img{width:33px}
+header small,.kicker{font-size:11px;font-weight:700;color:#675498;text-transform:uppercase;letter-spacing:1.35px}
+footer{position:absolute;bottom:11mm;left:16mm;right:16mm;border-top:1px solid #e7e6ec;padding-top:13px;color:#646372;font-size:12px}
+h1,h2,h3,p{margin:0}h1{font-size:39px;line-height:1.1;letter-spacing:-1.6px;font-weight:650;margin:9px 0 12px}
+h2{font-size:19px;letter-spacing:-.48px;margin:18px 0 5px;font-weight:660}
+p{color:#525262}b{font-weight:670;color:#2c2b3a}a{color:#583cb2}
+.hero{background:linear-gradient(90deg,#f1edfcf2,#f5eefa99 38%,transparent 72%),url('../public/valley.png') center/cover;padding:32px;border-radius:20px;height:204px;display:flex;flex-direction:column;justify-content:center}
+.hero p{max-width:306px}
+.step{display:grid;grid-template-columns:32px 1fr;gap:14px;margin:22px 0}
+.index{display:grid;place-items:center;width:31px;height:31px;border-radius:10px;background:#efeafd;color:#5844b3;font-weight:650}
+.step h2{margin:1px 0 5px}
+.box{border-radius:14px;padding:16px 19px;background:#f5f4f9;margin-top:14px;color:#4d4c61;font-size:14px;break-inside:avoid}
+code{font:13px/1.45 "Liberation Mono",monospace;color:#343345;overflow-wrap:anywhere}
+.box code{display:block;margin-top:5px}.small{font-size:13px;color:#606070}
+.screenshot{display:block;width:100%;border-radius:15px;border:1px solid #e0dfeb;margin:18px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid h2{margin-top:7px}
+.grid p{font-size:14px}
+.may{background:linear-gradient(100deg,#efebfd,#f7f5fb);padding:17px 20px;margin-top:18px;border-radius:15px}
+.may h2{margin:0 0 5px}.may p{font-size:14px}
+.keys{display:flex;justify-content:space-between;font-size:12px;color:#57566a;margin-top:17px}
+kbd{font:600 12px DM;color:#403652;border:1px solid #d9d8e0;border-radius:5px;padding:3px 6px;background:#f9f9fb;margin-right:5px}
+.rule{border-top:1px solid #e5e5ed;margin:18px 0 15px}
+</style></head>
+<body>
+<article>
+<header><span><img src="../public/mark.svg" alt="">Mark Zero</span><small>Windows x64 &nbsp; / &nbsp; 1.0.1</small></header>
+<div class="hero"><div class="kicker">Quick start</div><h1>Install Mark Zero</h1><p>Your personal planner and May, your offline AI assistant, in one Windows app.</p></div>
+<div class="step"><span class="index">1</span><div><h2>Check your PC</h2><p>Use Windows 10 or 11 on a 64-bit Intel or AMD PC with 1 GB free. Setup includes the runtime and May’s model. You can start without an account, an API key or any other software.</p></div></div>
+<div class="step"><span class="index">2</span><div><h2>Verify the download</h2><p>For a ZIP, right-click and choose <b>Extract All</b>. Open the folder containing <b>Mark-Zero-1.0.1-Setup-x64.exe</b> in File Explorer. Type <b>powershell</b> in the address bar, press Enter and run the command below.</p>
+<div class="box"><b>PowerShell</b><code>Get-FileHash .\Mark-Zero-1.0.1-Setup-x64.exe -Algorithm SHA256</code><p style="margin-top:11px"><b>Expected SHA-256</b></p><code id="digest">See SHA256SUMS.txt in the release.</code></div>
+<p class="small" style="margin-top:10px">Compare all 64 characters, ignoring case. This build is unsigned. A matching hash checks integrity. Windows may still warn about an unknown publisher. Stop if you don’t trust the source or the hash differs. Leave Windows security enabled.</p></div></div>
+<div class="step"><span class="index">3</span><div><h2>Run setup</h2><p>Close any running copy of Mark Zero. Double-click the installer, choose <b>Next</b>, review the MIT license and choose <b>I Agree</b>. Setup installs for your Windows account. Leave <b>Open Mark Zero</b> selected and choose <b>Finish</b>.</p></div></div>
+<div class="step"><span class="index">4</span><div><h2>Make it yours</h2><p>Open <b>Settings</b> to set your name, currency and theme. Edit the four starter tasks and habits or select <b>Remove starter items</b> at the bottom of Today. Reopen the app anytime from Start or the desktop.</p></div></div>
+<footer><span>Build with AI by Sahil</span><span>01 &nbsp; / &nbsp; 03</span></footer>
+</article>
+<article>
+<header><span><img src="../public/mark.svg" alt="">Mark Zero</span><small>Everyday use</small></header>
+<h1>Start with Today</h1><p>Pick your priorities, check in and ask May to find time for what’s next.</p>
+<img class="screenshot" src="../release/Mark-Zero.png" alt="The Today dashboard with a daily plan, habits, mood check-in and a focus timer.">
+<div class="grid"><div><h2>Build a routine</h2><p>Use <b>New</b> to add a task, habit or event. Choose a date and repeat count to create individually editable copies. Check off completed items. Keep the app open for timers and desktop alerts.</p></div>
+<div><h2>Organize by life area</h2><p>Link a task to a goal, update goal progress and review <b>Insights</b>. Keep notes in <b>Journal</b>, track health and spending, and use <b>People</b> for gentle reminders to reconnect.</p></div></div>
+<div class="may"><h2>Ask May</h2><p>Try “Plan my day”, “Remind me to call Dad tomorrow at 6 pm”, “I slept 7.5 hours”, or “How much did I spend on food this month?” May uses a local English MiniLM model and planning tools. Check times, amounts and suggestions before saving a draft. Chat clears when you quit.</p></div>
+<div class="keys"><span><kbd>Ctrl K</kbd>Search</span><span><kbd>N</kbd>New</span><span><kbd>M</kbd>May</span><span><kbd>?</kbd>Shortcuts</span><span><kbd>Esc</kbd>Close dialog</span></div>
+<footer><span>Build with AI by Sahil</span><span>02 &nbsp; / &nbsp; 03</span></footer>
+</article>
+<article>
+<header><span><img src="../public/mark.svg" alt="">Mark Zero</span><small>Privacy and support</small></header>
+<h1>Keep your records safe</h1>
+<p>Windows protects local records under your account. There’s no cloud sync. Back up before changing accounts or reinstalling Windows.</p>
+<div class="grid" style="margin-top:4px"><div class="box"><b>Protected backup</b><p>In Settings choose <b>Protected backup</b>. Set a unique passphrase of 12 or more characters. Keep the .mzero file and passphrase safe. Mark Zero cannot recover a lost passphrase.</p></div><div class="box"><b>Plain JSON</b><p><b>Export JSON</b> saves a readable copy. Anyone with this file can see your records, including journal entries and health information. Keep it private.</p></div></div>
+<h2>Restore or switch PCs</h2><p>Install Mark Zero on the destination PC. Open <b>Settings → Restore backup</b>, select your file and unlock it if prompted. Check the record counts. Restoring replaces all current records and settings, so back up any data you want to keep first.</p>
+<div class="rule"></div>
+<h2>Optional open-ended chat</h2>
+<p>May’s built-in planner works offline. To add generative chat, install <a href="https://ollama.com/download/windows">Ollama for Windows</a>. Check hardware requirements. This PowerShell command downloads a local model of several gigabytes.</p>
+<div class="box"><code>ollama pull qwen3:4b</code><p class="small" style="margin-top:5px">For a smaller model, use <code style="display:inline">ollama pull qwen3:0.6b</code> instead.</p></div>
+<p style="margin-top:12px">With Ollama running, open <b>Settings → Find models</b>. Pick your model and switch modes in <b>Ask May</b>. Only messages in that mode go to the local Ollama service. Use a trusted local model. Select <b>May offline</b> to work with your planner.</p>
+<div class="rule"></div>
+<h2>Recovery and removal</h2>
+<p>If Mark Zero can’t open your data, close it, check disk space and sign in with the original account. Preserve a copy of the whole <code>%APPDATA%\Mark Zero</code> folder. Read the recovery steps in <code>%LOCALAPPDATA%\Programs\Mark Zero\INSTALL.txt</code>.</p>
+<p style="margin-top:11px">To uninstall, quit the app and choose <b>Windows Settings → Apps → Mark Zero → Uninstall</b>. Your workspace stays on the PC. To clear records first, use <b>Erase all data</b> inside Mark Zero. Keep or remove separate backup files as needed.</p>
+<footer><span>Build with AI by Sahil</span><span>03 &nbsp; / &nbsp; 03</span></footer>
+</article>
+</body></html>

@@ -1,0 +1,9 @@
+.cache
+dist
+out
+release
+public/may
+node_modules
+licenses
+test-results
+package-lock.json
