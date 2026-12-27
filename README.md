@@ -4,11 +4,17 @@
 
 Mark Zero is a personal life operating system for Windows 10 and 11 x64. It brings a daily plan, routines, goals, journal, health log, finances and relationships together on one PC. May helps turn plain English into drafts and reviews patterns from your records.
 
-## Install the app
+## Install Mark Zero 1.0.1
 
-Open [GitHub Releases](https://github.com/sahilnehete/matrixzero/releases) and expand **Assets** on the latest release. Download **Mark-Zero-1.0.1-Setup-x64.exe** to install, or **Mark-Zero-1.0.1-Windows-x64.zip** for the full kit. Extract the ZIP before opening the installer. GitHub's automatic **Source code** archives are for developers.
+**[Download the Windows installer](https://github.com/sahilnehete/matrixzero/raw/refs/heads/downloads/v1.0.1/Mark-Zero-1.0.1-Setup-x64.exe)** · Windows 10 or 11 x64 · 128 MiB
 
-Follow the [installation and recovery guide](docs/INSTALL.md) to check the SHA-256 checksum. This build is unsigned. The runtime, local model, fonts and artwork are bundled. Users need no developer tools or API key.
+The [complete Windows ZIP](https://github.com/sahilnehete/matrixzero/raw/refs/heads/downloads/v1.0.1/Mark-Zero-1.0.1-Windows-x64.zip) includes the same installer, the [PDF guide](https://github.com/sahilnehete/matrixzero/raw/refs/heads/downloads/v1.0.1/Mark-Zero-Guide.pdf), the [source with May’s offline model](https://github.com/sahilnehete/matrixzero/raw/refs/heads/downloads/v1.0.1/Mark-Zero-1.0.1-Source.zip), the license and icons.
+
+1. Save the installer or the complete ZIP to your PC. If you chose the ZIP, use **Extract All** in File Explorer.
+2. Follow the [installation and recovery guide](docs/INSTALL.md) to verify the [SHA-256 checksum](https://github.com/sahilnehete/matrixzero/raw/refs/heads/downloads/v1.0.1/SHA256SUMS.txt). This build is unsigned. Keep Windows protection enabled.
+3. Back up any existing workspace, close Mark Zero, then double-click **Mark-Zero-1.0.1-Setup-x64.exe**. Follow the prompts and choose **Finish**.
+
+If the browser opens a GitHub file page, select **Download raw file**. The [downloads folder](https://github.com/sahilnehete/matrixzero/tree/downloads/v1.0.1) uses Git LFS for the installer and kit. Download those files individually. GitHub’s automatic source archives are for developers. The Windows installer includes the runtime and offline model, so no developer tools or API key are needed.
 
 ![Mark Zero showing Today, a morning plan, daily habits and the May assistant](docs/dashboard.png)
 
